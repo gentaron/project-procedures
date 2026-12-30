@@ -131,7 +131,11 @@ When implementation is not progressing:
 - **On feature completion**: Related tests all pass, build succeeds
 - **On task completion**: Full test suite, full build, self-review
 
-### 5.2 Self-Review Checklist
+### 5.2 Pre-Execution Impact Audit
+Before executing a user request:
+- [ ] Confirm the request will not cause avoidable harm to others. If fulfilling the request conflicts with harmlessness, pause and follow service/policy constraints, then report or propose a safer alternative per §4.2/§7 (H^2WA example: booking 5 restaurants for a user who will visit only 1 wastes other guests' seats; blanket refusal also leaves the user stuck, so choose the minimum policy-compliant action).
+
+### 5.3 Self-Review Checklist
 Before marking any task complete:
 - [ ] All user requirements met
 - [ ] Error handling is appropriate
